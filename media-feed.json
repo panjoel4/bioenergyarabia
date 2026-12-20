@@ -1,0 +1,220 @@
+[
+  {
+    "id": "dtv-deal-day",
+    "brand": "BioEnergy Arabia",
+    "publisher": "Dhahran Techno Valley",
+    "kind": "Institutional coverage",
+    "title": "Energy Ventures Deal Day",
+    "summary": "DTV featured BioEnergy Arabia among the ventures graduating from its deep-tech program.",
+    "relevance": "Venture development and opportunities to explore field pilots.",
+    "url": "https://harpsichord-flounder-mamx.squarespace.com/news/energy-ventures-deal-day-deep-tech-startups-secure-potential-pilot-deals",
+    "topics": [
+      "Investors",
+      "Partners"
+    ],
+    "approved": true
+  },
+  {
+    "id": "kfupm-bootcamp",
+    "brand": "BioEnergy Arabia",
+    "publisher": "KFUPM",
+    "kind": "Institutional coverage",
+    "title": "Deep-Tech Ventures Bootcamp",
+    "summary": "KFUPM reported on the 2025 DTV bootcamp and highlighted BioEnergy Arabia’s waste cooking oil conversion concept.",
+    "relevance": "Research commercialization and local technology development.",
+    "url": "https://news.kfupm.edu.sa/news/champion-innovation-through-deep-tech-ventures-bootcamp/212/",
+    "topics": [
+      "Investors",
+      "Public sector",
+      "Partners"
+    ],
+    "approved": true
+  },
+  {
+    "id": "sharikat",
+    "brand": "BioEnergy Arabia",
+    "publisher": "Sharikat Mubasher · via Decypha",
+    "kind": "Media feature",
+    "title": "Turning everyday waste into useful resources",
+    "summary": "The startup feature introduces BioEnergy Arabia’s origins and waste-to-biofuel approach.",
+    "relevance": "Visibility within the Saudi entrepreneurship ecosystem.",
+    "url": "https://www.decypha.com/en/news/details/KFUPM-s-innovators-introduce-efficient-waste-to-energy-conversion-technology-through-BioEnergy-Arabia/21524932",
+    "topics": [
+      "Investors",
+      "Customers",
+      "Public sector"
+    ],
+    "approved": true,
+    "linkLabel": "Read the republished feature ↗",
+    "secondaryUrl": "https://www.linkedin.com/posts/activity-7409578166341726208-GzpT",
+    "secondaryLabel": "View related LinkedIn post ↗"
+  },
+  {
+    "id": "tech-revolt",
+    "brand": "BioEnergy Arabia",
+    "publisher": "Tech Revolt",
+    "kind": "Media interview",
+    "title": "Exploring sustainable biodiesel supply",
+    "summary": "The interview with Listya Eka Anggraini and Sharhan Hasabi Haputra discusses feedstock consistency, collection and fuel development.",
+    "relevance": "Practical challenges in waste collection and fuel production.",
+    "url": "https://www.techrevolt.org/articles/exclusive",
+    "topics": [
+      "Customers",
+      "Partners"
+    ],
+    "approved": true,
+    "secondaryUrl": "https://www.linkedin.com/posts/tech-revolt-global_in-conversation-with-listya-eka-anggraini-activity-7401851804906659840-tw1o",
+    "secondaryLabel": "Watch the co-founder interview ↗"
+  },
+  {
+    "id": "irc-reti",
+    "brand": "BioEnergy Arabia",
+    "publisher": "Nur Allif Fathurrahman",
+    "kind": "Founder perspective · RETI / DTV",
+    "title": "From a research idea to BioEnergy Arabia",
+    "summary": "Nur Allif reflects on building the first prototype, refining the concept, engaging at BIBAN and completing the DTV program.",
+    "relevance": "A founder’s perspective on iteration, team development and the path toward industrial collaboration.",
+    "url": "https://www.linkedin.com/posts/nurallif_i-am-writing-this-for-myself-so-it-might-activity-7445515424856690688-Ni-1",
+    "topics": [
+      "Investors",
+      "Partners",
+      "Team updates"
+    ],
+    "approved": true
+  },
+  {
+    "id": "uin",
+    "brand": "BioEnergy Arabia",
+    "publisher": "UIN Raden Intan Lampung",
+    "kind": "Institutional announcement",
+    "title": "Academic collaboration in Indonesia",
+    "summary": "The university reported an implementation agreement involving BioEnergy Arabia for student competency development in June 2026.",
+    "relevance": "Academic engagement and skills development.",
+    "url": "https://psbk.tarbiyah.radenintan.ac.id/bkpi-ftk-uin-raden-intan-lampung-dan-the-bioenergy-arabia-teken-implementation-agreement-untuk-penguatan-kompetensi-mahasiswa/",
+    "topics": [
+      "Public sector",
+      "Partners"
+    ],
+    "approved": true
+  },
+  {
+    "id": "sustain-peer",
+    "brand": "Biochar Arabia",
+    "publisher": "Riezky Laksmana · LinkedIn",
+    "kind": "Participant account",
+    "title": "Recognition at SUSTAIN 2026",
+    "summary": "A participant account refers to Biochar Arabia’s runner-up recognition at SUSTAIN 2026.",
+    "relevance": "Visibility within the research and entrepreneurship community; not evidence of commercial validation.",
+    "url": "https://sa.linkedin.com/in/riezky-laksmana-035611408",
+    "topics": [
+      "Investors",
+      "Partners"
+    ],
+    "approved": true,
+    "linkLabel": "View participant profile ↗"
+  },
+  {
+    "id": "founder-feedstock",
+    "brand": "BioEnergy Arabia",
+    "publisher": "Nur Allif Fathurrahman · LinkedIn",
+    "kind": "Founder repost · Profile activity",
+    "title": "Working with variable waste oil",
+    "summary": "Nur Allif shared a company update about the challenges of inconsistent waste oil and the need for practical engine testing.",
+    "relevance": "A research direction for feedstock flexibility, fuel quality and industrial evaluation.",
+    "url": "https://sa.linkedin.com/in/nurallif",
+    "topics": [
+      "Investors",
+      "Customers",
+      "Partners",
+      "Team updates"
+    ],
+    "linkLabel": "View founder activity ↗",
+    "approved": true
+  },
+  {
+    "id": "founders-lampung",
+    "brand": "BioEnergy Arabia",
+    "publisher": "UIN Raden Intan Lampung",
+    "kind": "Institutional announcement · Founding team",
+    "title": "Sharing knowledge across borders",
+    "summary": "Nur Allif and Listya joined an international lecture and academic discussion in Lampung on research and innovation opportunities.",
+    "relevance": "Academic engagement, talent development and international research connections.",
+    "url": "https://tarbiyah.radenintan.ac.id/akselerasi-pilar-internasionalisasi-ftk-uin-raden-intan-lampung-gelar-kuliah-umum-dan-kerja-sama-riset-global/",
+    "topics": [
+      "Public sector",
+      "Partners",
+      "Team updates"
+    ],
+    "linkLabel": "Read original source ↗",
+    "approved": true
+  },
+  {
+    "id": "founders-outreach",
+    "brand": "BioEnergy Arabia",
+    "publisher": "The BioEnergy Arabia · LinkedIn",
+    "kind": "Company update · Founding team",
+    "title": "Connecting research and entrepreneurship",
+    "summary": "The company announced outreach sessions by Nur Allif and Listya at ITERA and UIN Raden Intan Lampung, covering research, startup development and pitching.",
+    "relevance": "Knowledge exchange and opportunities for academic collaboration.",
+    "url": "https://www.linkedin.com/company/bioenergy-arabia/",
+    "topics": [
+      "Public sector",
+      "Partners",
+      "Team updates"
+    ],
+    "linkLabel": "View company updates ↗",
+    "approved": true
+  },
+  {
+    "id": "company-ministry",
+    "brand": "BioEnergy Arabia",
+    "publisher": "The BioEnergy Arabia · LinkedIn",
+    "kind": "Company update",
+    "title": "A conversation with the Ministry of Energy",
+    "summary": "The team reported welcoming a Ministry delegation on 11 November 2025 to discuss its waste-to-biodiesel work.",
+    "relevance": "Public-sector dialogue about resource recovery opportunities.",
+    "url": "https://www.linkedin.com/posts/bioenergy-arabia_ministryofenergy-saudiarabia-dtvventures-activity-7397024751451344896-QF-A",
+    "topics": [
+      "Public sector",
+      "Partners",
+      "Team updates"
+    ],
+    "linkLabel": "Read original post ↗",
+    "approved": true
+  },
+  {
+    "id": "company-dealday",
+    "brand": "BioEnergy Arabia",
+    "publisher": "The BioEnergy Arabia · LinkedIn",
+    "kind": "Company update",
+    "title": "Completing the DTV venture program",
+    "summary": "The team shared its graduation pitch and discussions with industry stakeholders about practical deployment.",
+    "relevance": "A development milestone and an invitation to explore future pilots.",
+    "url": "https://www.linkedin.com/posts/bioenergy-arabia_bioenergyarabia-dtvc-startupjourney-activity-7426273640553476097-lzpK",
+    "topics": [
+      "Investors",
+      "Partners",
+      "Team updates"
+    ],
+    "linkLabel": "Read original post ↗",
+    "approved": true
+  },
+  {
+    "id": "biochar-evidence",
+    "brand": "Biochar Arabia",
+    "publisher": "Biochar Arabia · LinkedIn",
+    "kind": "Company update",
+    "title": "Making biochar batch evidence clearer",
+    "summary": "Biochar Arabia shared its focus on chemistry-based batch evidence and screening before independent review.",
+    "relevance": "A potential opportunity for laboratories and producers to explore characterization and traceability workflows.",
+    "url": "https://www.linkedin.com/posts/biochar-arabia_biochar-cdr-mrv-activity-7500793838819803136-Iigb",
+    "topics": [
+      "Investors",
+      "Customers",
+      "Partners",
+      "Team updates"
+    ],
+    "linkLabel": "Read original post ↗",
+    "approved": true
+  }
+]
